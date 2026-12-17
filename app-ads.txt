@@ -1,0 +1,9 @@
+# Authorized Sellers for Apps (app-ads.txt) for VitraFlow (com.arsalangames.studio)
+# Publisher ID verified from AdMob App ID: ca-app-pub-5958323941510398~8483907825
+#
+# MANUAL DEPLOYMENT REQUIRED:
+# 1. Host this file at the root of the developer website URL listed in Google Play Console
+#    (for example: https://your-developer-domain.com/app-ads.txt).
+# 2. Verify the exact seller line matches AdMob Console -> Apps -> app-ads.txt.
+# 3. Allow up to 24 hours for AdMob to crawl and mark status as Verified.
+google.com, pub-5958323941510398, DIRECT, f08c47fec0942fa0
